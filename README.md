@@ -2,7 +2,7 @@
 
 A four-page Power BI dashboard that looks at where a retail business makes and loses money, with a focus on how discounting affects profit.
 
-![Overview page](screenshots/01_overview.png)
+![Overview page](01_overview.png)
 
 ## Business question
 
@@ -53,9 +53,9 @@ IF(HASONEVALUE(DimCalendar[Year]),
 | **Discount impact** | Margin by discount band, discount band summary, average discount by region |
 | **Regions & customers** | Top and bottom 10 states by profit, segment performance, top customers |
 
-![Products](screenshots/02_products.png)
-![Discount impact](screenshots/03_discount_impact.png)
-![Regions and customers](screenshots/04_regions_customers.png)
+![Products](02_products.png)
+![Discount impact](03_discount_impact.png)
+![Regions and customers](04_regions_customers.png)
 
 ## Key insights
 
@@ -84,4 +84,4 @@ IF(HASONEVALUE(DimCalendar[Year]),
 
 - `Superstore_Sales_Dashboard.pbix`: the Power BI report
 - `Superstore_Sales_Dashboard.pdf`: all four pages as a PDF
-- `screenshots/`: page images used above
+- 01_overview.png to 04_regions_customers.png: page images used above
